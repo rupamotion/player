@@ -5,7 +5,7 @@
 export type { PlayerData, PlayerState, RupaFile } from "./data";
 
 /** The player's version (`package.json`). */
-export const PLAYER_VERSION = "0.1.0-rc.1";
+export const PLAYER_VERSION = "0.1.0-rc.2";
 
 /**
  * The file of `/element` in the package (its build, `dist/`): the export's CDN line loads

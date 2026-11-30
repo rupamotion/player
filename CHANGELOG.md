@@ -14,6 +14,11 @@ The first release.
 - `@rupamotion/player/element`: the `<rupa-player>` element, and every snippet root of the page mounted.
 - `@rupamotion/player/react`: `RupaPlayer` and `useRupaPlayer` (`"use client"`).
 
+## 0.1.0-rc.2
+
+The second release candidate of 0.1.0, under the `next` tag: the same code as 0.1.0-rc.1, the first version this
+repository's release workflow publishes (with provenance).
+
 ## 0.1.0-rc.1
 
 The release candidate of 0.1.0, published under the `next` tag, with the features listed under 0.1.0.

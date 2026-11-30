@@ -1,6 +1,6 @@
 {
 	"name": "@rupamotion/player",
-	"version": "0.1.0-rc.1",
+	"version": "0.1.0-rc.2",
 	"description": "The Rupamotion player: plays and controls the animations a Rupamotion export writes.",
 	"license": "MIT",
 	"repository": {
