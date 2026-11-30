@@ -1,0 +1,26 @@
+[
+	{
+		"name": "core (dist/index.js)",
+		"path": "dist/index.js",
+		"gzip": true,
+		"limit": "3728 B"
+	},
+	{
+		"name": "/file (dist/file.js, beyond the core)",
+		"path": "dist/file.js",
+		"gzip": true,
+		"limit": "4720 B"
+	},
+	{
+		"name": "/element (dist/element.js, beyond the core and /file)",
+		"path": "dist/element.js",
+		"gzip": true,
+		"limit": "1024 B"
+	},
+	{
+		"name": "/react (dist/react.js, beyond the core and /file)",
+		"path": "dist/react.js",
+		"gzip": true,
+		"limit": "1232 B"
+	}
+]
