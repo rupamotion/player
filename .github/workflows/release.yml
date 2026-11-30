@@ -117,4 +117,6 @@ jobs:
           node-version: 24
           registry-url: https://registry.npmjs.org
       - name: Publish the tarball verify built
-        run: npm publish "package/rupamotion-player-$VERSION.tgz" --provenance --access public --tag "$DIST_TAG"
+        # `./` makes it a file: npm reads `package/<name>.tgz` as the GitHub repository `package/<name>.tgz` (v0.1.0-rc.2's
+        # first run failed on a git ls-remote of it).
+        run: npm publish "./package/rupamotion-player-$VERSION.tgz" --provenance --access public --tag "$DIST_TAG"
