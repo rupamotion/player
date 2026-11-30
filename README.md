@@ -17,7 +17,7 @@ A `.rupaplay` file and one element, with nothing else to build
 ([Quick start](https://player.rupamotion.com/start/quick-start/)):
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@rupamotion/player@0.1.0-rc.2/dist/element.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@rupamotion/player@0.1.0/dist/element.js"></script>
 
 <rupa-player src="/hero.rupaplay" cloak></rupa-player>
 
@@ -41,7 +41,7 @@ In React, [`<RupaPlayer>`](https://player.rupamotion.com/frameworks/react/) take
 
 Gzipped (level 9), checked in CI with `size-limit`. The measured column is the build this README was written from.
 
-| Entry | Limit | Measured at 0.1.0-rc.2 |
+| Entry | Limit | Measured at 0.1.0 |
 | --- | --- | --- |
 | Core, the copy inlined in a snippet | ≤ 3.36 KB (3440 B) | 3425 B |
 | `@rupamotion/player` (`dist/index.js`, with the full table check) | ≤ 3.7 KB (3728 B) | 3704 B |
